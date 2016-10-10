@@ -1,5 +1,6 @@
 ## Mongo Plugin 
 
+```javascript
 var MongoClient = require('mongodb').MongoClient;
 var dataBase= "mongodb://localhost/pdb";
 
@@ -10,3 +11,4 @@ MongoClient.connect(dataBase, function(err, db) {
         			res.end();
     });
 	});
+```
